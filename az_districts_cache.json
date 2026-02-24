@@ -1,0 +1,407 @@
+[
+  {
+    "name": "Agua Fria Union High School District",
+    "website": "https://www.aguafria.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Alhambra Elementary School District",
+    "website": "https://www.alhambraaz.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Amphitheater Unified School District",
+    "website": "https://www.amphi.com",
+    "county": "Pima",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Balsz Elementary School District",
+    "website": "https://www.balsz.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Cartwright Elementary School District",
+    "website": "https://www.cartwright.k12.az.us",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Cave Creek Unified School District",
+    "website": "https://www.ccusd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Chandler Unified School District",
+    "website": "https://www.cusd80.com",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Creighton Elementary School District",
+    "website": "https://www.creightonschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Deer Valley Unified School District",
+    "website": "https://www.dvusd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Dysart Unified School District",
+    "website": "https://www.dysart.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Flagstaff Unified School District",
+    "website": "https://www.fusd1.org",
+    "county": "Coconino",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Flowing Wells Unified School District",
+    "website": "https://www.flowingwells.org",
+    "county": "Pima",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Fountain Hills Unified School District",
+    "website": "https://www.fhusd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Gilbert Public Schools",
+    "website": "https://www.gilbertschools.net",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Glendale Elementary School District",
+    "website": "https://www.gesd40.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Glendale Union High School District",
+    "website": "https://www.guhsdaz.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Higley Unified School District",
+    "website": "https://www.husd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Isaac Elementary School District",
+    "website": "https://www.isaacschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Kyrene Elementary School District",
+    "website": "https://www.kyrene.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Laveen Elementary School District",
+    "website": "https://www.laveeneld.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Litchfield Elementary School District",
+    "website": "https://www.lesd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Madison Elementary School District",
+    "website": "https://www.madisonaz.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Mesa Public Schools",
+    "website": "https://www.mpsaz.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Murphy Elementary School District",
+    "website": "https://www.murphyschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Nogales Unified School District",
+    "website": "https://www.nusd.k12.az.us",
+    "county": "Santa Cruz",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Osborn Elementary School District",
+    "website": "https://www.osbornschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Paradise Valley Unified School District",
+    "website": "https://www.pvschools.net",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Peoria Unified School District",
+    "website": "https://www.pusd11.net",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Phoenix Elementary School District",
+    "website": "https://www.phxschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Phoenix Union High School District",
+    "website": "https://www.phoenixunion.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Prescott Unified School District",
+    "website": "https://www.prescottschools.com",
+    "county": "Yavapai",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Queen Creek Unified School District",
+    "website": "https://www.qcusd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Roosevelt Elementary School District",
+    "website": "https://www.rooseveltelementary.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Scottsdale Unified School District",
+    "website": "https://www.susd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Sunnyside Unified School District",
+    "website": "https://www.susd12.org",
+    "county": "Pima",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Tempe Elementary School District",
+    "website": "https://www.tempeschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Tempe Union High School District",
+    "website": "https://www.tempunion.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Tolleson Elementary School District",
+    "website": "https://www.tesd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Tolleson Union High School District",
+    "website": "https://www.tuhsd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Tucson Unified School District",
+    "website": "https://www.tusd1.org",
+    "county": "Pima",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Washington Elementary School District",
+    "website": "https://www.wesdschools.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Wickenburg Unified School District",
+    "website": "https://www.wusd9.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Wilson Elementary School District",
+    "website": "https://www.wilsonsd.org",
+    "county": "Maricopa",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Yuma Elementary School District",
+    "website": "https://www.yuma.org",
+    "county": "Yuma",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  },
+  {
+    "name": "Yuma Union High School District",
+    "website": "https://www.yumaunion.org",
+    "county": "Yuma",
+    "city": "",
+    "nces_id": "",
+    "type": "Local school district",
+    "state": "AZ"
+  }
+]

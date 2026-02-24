@@ -1,0 +1,95 @@
+2026-02-24 15:07:26,462 [INFO] =================================================================
+2026-02-24 15:07:26,462 [INFO]   Arizona School Superintendent Scraper
+2026-02-24 15:07:26,462 [INFO] =================================================================
+2026-02-24 15:07:26,462 [INFO]   AI analysis: disabled (set ANTHROPIC_API_KEY to enable)
+2026-02-24 15:07:26,677 [INFO] 
+Loading Arizona school districts …
+2026-02-24 15:07:26,677 [INFO]   Fetching districts page 1 from Urban Institute …
+2026-02-24 15:07:56,875 [ERROR]   Urban Institute fetch failed (page 1): HTTPSConnectionPool(host='educationdata.urban.org', port=443): Read timed out. (read timeout=30)
+2026-02-24 15:07:56,875 [INFO]   Urban Institute returned 0 AZ districts.
+2026-02-24 15:07:56,875 [WARNING] Urban Institute API unavailable – using fallback list.
+2026-02-24 15:07:56,878 [INFO] Cached 45 districts to az_districts_cache.json
+2026-02-24 15:07:56,878 [INFO]   5 districts to process.
+
+2026-02-24 15:07:56,934 [INFO] 
+Processing: Agua Fria Union High School District
+2026-02-24 15:07:56,934 [INFO]   Scraping https://www.aguafria.org …
+2026-02-24 15:08:11,205 [INFO]   Found superintendent page: https://www.aguafria.org
+2026-02-24 15:08:13,325 [INFO] 
+Processing: Alhambra Elementary School District
+2026-02-24 15:08:13,326 [INFO]   Scraping https://www.alhambraaz.org …
+2026-02-24 15:10:04,522 [INFO] 
+Processing: Amphitheater Unified School District
+2026-02-24 15:10:04,524 [INFO]   Scraping https://www.amphi.com …
+2026-02-24 15:10:05,299 [INFO]   Found superintendent page: https://www.amphi.com/superintendent
+2026-02-24 15:10:07,657 [INFO] 
+Processing: Balsz Elementary School District
+2026-02-24 15:10:07,657 [INFO]   Scraping https://www.balsz.org …
+2026-02-24 15:10:10,983 [INFO]   Found superintendent page: https://www.balsz.org/departments/superintendent/superintendent
+2026-02-24 15:10:11,097 [INFO]   Searching LinkedIn for Looking Forward …
+2026-02-24 15:10:12,104 [WARNING] Impersonate 'safari_17.0' does not exist, using 'random'
+2026-02-24 15:10:12,499 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com/in%20%22Looking%20Forward%22%20superintendent%20%22Balsz%20Elementary%20School%20District%22%20Arizona 200
+2026-02-24 15:10:12,742 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Alinkedin.com%2Fin+%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona&limit=1 200
+2026-02-24 15:10:13,438 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com%2Fin+%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona 403
+2026-02-24 15:10:14,600 [INFO] response: https://yandex.com/search/site/?text=site%3Alinkedin.com%2Fin+%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona&web=1&searchid=8318537 200
+2026-02-24 15:10:15,405 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com%2Fin+%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona&source=web 200
+2026-02-24 15:10:15,416 [INFO]   Searching for hire announcement …
+2026-02-24 15:10:16,603 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%22Looking%20Forward%22%20superintendent%20%22Balsz%20Elementary%20School%20District%22%20Arizona%20hired%20appointed%20biography 200
+2026-02-24 15:10:16,811 [INFO] response: https://grokipedia.com/api/typeahead?query=%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona+hired+appointed+biography&limit=1 200
+2026-02-24 15:10:17,970 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 200 OK"
+2026-02-24 15:10:18,618 [INFO] response: https://yandex.com/search/site/?text=%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona+hired+appointed+biography&web=1&searchid=4402624 200
+2026-02-24 15:10:21,431 [INFO] 
+Processing: Cartwright Elementary School District
+2026-02-24 15:10:21,431 [INFO]   Scraping https://www.cartwright.k12.az.us …
+2026-02-24 15:14:07,970 [INFO] Excel saved → az_superintendents.xlsx
+2026-02-24 15:14:07,971 [INFO] CSV saved → az_superintendents.csv
+2026-02-24 15:14:07,971 [INFO] 
+=================================================================
+2026-02-24 15:14:07,971 [INFO]   Done!  5 districts processed.
+2026-02-24 15:14:07,971 [INFO]   Excel → az_superintendents.xlsx
+2026-02-24 15:14:07,971 [INFO]   CSV   → az_superintendents.csv
+2026-02-24 15:28:17,703 [INFO] =================================================================
+2026-02-24 15:28:17,704 [INFO]   Arizona School Superintendent Scraper
+2026-02-24 15:28:17,704 [INFO] =================================================================
+2026-02-24 15:28:17,704 [INFO]   AI analysis: disabled (set ANTHROPIC_API_KEY to enable)
+2026-02-24 15:28:17,773 [INFO] 
+Loading Arizona school districts …
+2026-02-24 15:28:17,773 [INFO] Loading districts from cache …
+2026-02-24 15:28:17,774 [INFO]   45 districts loaded from cache.
+2026-02-24 15:28:17,774 [INFO]   5 districts to process.
+
+2026-02-24 15:28:17,783 [INFO] 
+Processing: Agua Fria Union High School District
+2026-02-24 15:28:17,783 [INFO]   Scraping https://www.aguafria.org …
+2026-02-24 15:28:37,435 [INFO]   Found superintendent page: https://www.aguafria.org
+2026-02-24 15:28:39,558 [INFO] 
+Processing: Alhambra Elementary School District
+2026-02-24 15:28:39,558 [INFO]   Scraping https://www.alhambraaz.org …
+2026-02-24 15:30:30,779 [INFO] 
+Processing: Amphitheater Unified School District
+2026-02-24 15:30:30,780 [INFO]   Scraping https://www.amphi.com …
+2026-02-24 15:30:31,544 [INFO]   Found superintendent page: https://www.amphi.com/superintendent
+2026-02-24 15:30:33,925 [INFO] 
+Processing: Balsz Elementary School District
+2026-02-24 15:30:33,926 [INFO]   Scraping https://www.balsz.org …
+2026-02-24 15:30:36,822 [INFO]   Found superintendent page: https://www.balsz.org/departments/superintendent/superintendent
+2026-02-24 15:30:36,944 [INFO]   Searching LinkedIn for Looking Forward …
+2026-02-24 15:30:37,953 [WARNING] Impersonate 'chrome_100' does not exist, using 'random'
+2026-02-24 15:30:38,226 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com/in%20%22Looking%20Forward%22%20superintendent%20%22Balsz%20Elementary%20School%20District%22%20Arizona 200
+2026-02-24 15:30:38,446 [INFO] response: https://grokipedia.com/api/typeahead?query=site%3Alinkedin.com%2Fin+%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona&limit=1 200
+2026-02-24 15:30:39,185 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com%2Fin+%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona&source=web 200
+2026-02-24 15:30:39,203 [INFO]   Searching for hire announcement …
+2026-02-24 15:30:40,277 [INFO] response: https://grokipedia.com/api/typeahead?query=%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona+hired+appointed+biography&limit=1 200
+2026-02-24 15:30:40,282 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%22Looking%20Forward%22%20superintendent%20%22Balsz%20Elementary%20School%20District%22%20Arizona%20hired%20appointed%20biography 200
+2026-02-24 15:30:40,811 [INFO] response: https://search.brave.com/search?q=%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona+hired+appointed+biography&source=web 200
+2026-02-24 15:30:41,126 [INFO] response: https://search.yahoo.com/search;_ylt=ruhoJgEl-sqTUDnOROqj-YAF;_ylu=Zu8DKHP5LSoMIeNGaAS9mnZ5013QZhEBXJWCIHRgnJnZc5I?p=%22Looking+Forward%22+superintendent+%22Balsz+Elementary+School+District%22+Arizona+hired+appointed+biography 200
+2026-02-24 15:30:45,312 [INFO] 
+Processing: Cartwright Elementary School District
+2026-02-24 15:30:45,313 [INFO]   Scraping https://www.cartwright.k12.az.us …
+2026-02-24 15:38:08,989 [INFO] Excel saved → az_superintendents.xlsx
+2026-02-24 15:38:08,990 [INFO] CSV saved → az_superintendents.csv
+2026-02-24 15:38:08,990 [INFO] 
+=================================================================
+2026-02-24 15:38:08,990 [INFO]   Done!  5 districts processed.
+2026-02-24 15:38:08,990 [INFO]   Excel → az_superintendents.xlsx
+2026-02-24 15:38:08,990 [INFO]   CSV   → az_superintendents.csv
